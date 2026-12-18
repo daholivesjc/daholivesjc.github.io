@@ -18,6 +18,31 @@ section.content{padding:80px 0}.split{display:grid;grid-template-columns:0.87fr 
 @media(max-width:600px){nav{flex-wrap:wrap;gap:10px;padding:14px 0}.links{width:100%;justify-content:space-between}.links a{font-size:14px}.phases{grid-template-columns:1fr;gap:32px}.facts{grid-template-columns:1fr;gap:13px;padding:19px 0}.fact,.fact:first-child{display:flex;align-items:baseline;gap:12px;border:0;padding:0}.fact strong{font-size:24px;min-width:115px}.fact span{font-size:14px}section.content{padding:50px 0}.hero h1{font-size:49px}.figure{padding:22px}.document{width:90%}.answer{width:98%}.end{padding:45px 0}.actions{gap:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .contact-methods{display:grid;gap:14px;font-style:normal;min-width:0;max-width:100%}.contact-methods .label{display:block;color:#d8e3d8;font-size:11px}.contact-methods a:not(.btn){display:block;width:fit-content;max-width:100%;overflow-wrap:anywhere}.contact-methods .btn{margin-top:4px}
+
+:root {
+  color-scheme: dark;
+  --ink: #eef3e8;
+  --paper: #111a17;
+  --muted: #bdcbbf;
+  --lime: #d3ed92;
+  --rule: #3c5045;
+  --panel: #1b2822;
+  --on-accent: #172518;
+}
+header, .band, .next { background: var(--panel); }
+.hero em, .items li:before, .applications a { color: var(--lime); }
+.btn, .btn.light, .skip { background: var(--lime); color: var(--on-accent); }
+.btn:hover, .btn.light:hover { background: #e6ffab; }
+a:focus-visible, summary:focus-visible { outline-color: #ffc481; }
+.figure { color: var(--ink); background-color: #152c23; outline: 1px solid var(--rule); }
+.document { background: #2c4035; color: var(--ink); box-shadow: -5px 6px 0 #586e5c, -10px 12px 0 #374b3d; }
+.doc-rule { background: #708371; }
+.excerpt mark { color: #effbd4; background: #435b36; }
+.answer { border-color: #263a26; }
+.answer > * { color: var(--on-accent); }
+.fact, .phase { border-color: var(--rule); }
+.applications { background: #17221d; border-left-color: #96b779; }
+.end { background: #20372c; color: var(--ink); }
 </style>
 </head>
 <body>
